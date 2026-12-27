@@ -1,6 +1,6 @@
-# 🌱 Soybean Market Price Analysis Dashboard
+# Soybean Market Price Analysis Dashboard
 
-## 📌 Project Overview
+## Project Overview
 
 This project analyzes historical soybean mandi (market) prices across India using **MySQL** and **Power BI**. The objective is to identify seasonal price trends, compare market performance across states, and generate business insights that can support farmers, traders, and agricultural analysts in making informed decisions.
 
@@ -8,7 +8,7 @@ The project follows a complete data analytics workflow from data cleaning to int
 
 ---
 
-## 🚀 Features
+## Features
 
 - Analysis of **1.19+ million soybean price records**
 - Data cleaning and preprocessing
@@ -22,7 +22,7 @@ The project follows a complete data analytics workflow from data cleaning to int
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Database:** MySQL
 - **Query Language:** SQL
@@ -32,20 +32,7 @@ The project follows a complete data analytics workflow from data cleaning to int
 
 ---
 
-## 📂 Project Workflow
-
-1. Data Collection
-2. Data Cleaning & Preprocessing
-3. Import Data into MySQL
-4. SQL Analysis
-5. Create SQL Views
-6. Connect MySQL with Power BI
-7. Build Interactive Dashboard
-8. Generate Business Insights
-
----
-
-## 🗄️ Database Schema
+## Database Schema
 
 Main Table:
 
@@ -69,7 +56,7 @@ Important Columns:
 
 ---
 
-## 📊 SQL Views
+## SQL Views
 
 The dashboard is built using the following SQL views:
 
@@ -82,7 +69,7 @@ These views reduce query complexity and improve dashboard performance.
 
 ---
 
-## 📈 Dashboard Highlights
+## Dashboard Highlights
 
 ### KPI Cards
 
@@ -104,7 +91,7 @@ These views reduce query complexity and improve dashboard performance.
 
 ---
 
-## 🔍 Key Insights
+## Key Insights
 
 - Average soybean prices show clear seasonal variation.
 - Prices generally peak during **April**.
@@ -114,43 +101,8 @@ These views reduce query complexity and improve dashboard performance.
 
 ---
 
-## 📁 Project Structure
 
-```text
-Soybean-Market-Price-Analysis/
-│
-├── data/
-│   └── soyabean_clean.csv
-│
-├── sql/
-│   ├── create_database.sql
-│   ├── analysis_queries.sql
-│   └── create_views.sql
-│
-├── powerbi/
-│   └── Soybean_Price_Dashboard.pbix
-│
-├── images/
-│   └── dashboard.png
-│
-└── README.md
-```
-
----
-
-## 📷 Dashboard Preview
-
-> Add a screenshot of your Power BI dashboard in the `images` folder and update this section.
-
-Example:
-
-```markdown
-![Dashboard](images/dashboard.png)
-```
-
----
-
-## 🎯 Future Improvements
+## Future Improvements
 
 - Price forecasting using Machine Learning
 - District-level drill-down analysis
@@ -161,7 +113,7 @@ Example:
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 **Sakshi Patil**
 
